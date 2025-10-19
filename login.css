@@ -1,0 +1,343 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #f5f5f5;
+    height: 100vh;
+    overflow-x: hidden; /* allow vertical scroll, prevent horizontal gaps */
+}
+
+.header {
+    background-color: #555;
+    color: white;
+    padding: 15px 20px;
+    font-size: 18px;
+    font-weight: normal;
+}
+
+.main-container {
+    display: flex;
+    height: 100vh;
+}
+
+.left-section {
+    flex: 1;
+    background-color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.logo-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.hau-logo {
+    display: block;
+    width: clamp(200px, 34vw, 360px);
+    height: auto;
+    border: none;
+}
+
+.logo {
+    width: 200px;
+    height: 200px;
+    position: relative;
+}
+
+.shield {
+    width: 100%;
+    height: 100%;
+    background-color: white;
+    border: 8px solid #8B1A1A;
+    border-radius: 20px 20px 40px 40px;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.angel-figure {
+    position: relative;
+    width: 80%;
+    height: 80%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.wings {
+    position: absolute;
+    width: 60px;
+    height: 40px;
+    background-color: white;
+    border-radius: 50px;
+    left: -20px;
+    top: 20px;
+    transform: rotate(-20deg);
+}
+
+.wings::after {
+    content: '';
+    position: absolute;
+    width: 60px;
+    height: 40px;
+    background-color: white;
+    border-radius: 50px;
+    right: -20px;
+    top: 0;
+    transform: rotate(40deg);
+}
+
+.body {
+    width: 20px;
+    height: 60px;
+    background-color: white;
+    border-radius: 10px;
+    position: relative;
+}
+
+.body::before {
+    content: '';
+    position: absolute;
+    width: 8px;
+    height: 8px;
+    background-color: white;
+    border-radius: 50%;
+    top: -5px;
+    left: 6px;
+}
+
+.small-shield {
+    position: absolute;
+    width: 30px;
+    height: 25px;
+    background-color: black;
+    border: 2px solid gold;
+    border-radius: 5px;
+    top: 10px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.letters {
+    color: gold;
+    font-size: 6px;
+    font-weight: bold;
+    line-height: 1;
+    margin-bottom: 2px;
+}
+
+.cross {
+    width: 8px;
+    height: 8px;
+    background-color: gold;
+    position: relative;
+    margin-bottom: 2px;
+}
+
+.cross::before {
+    content: '';
+    position: absolute;
+    width: 2px;
+    height: 8px;
+    background-color: gold;
+    left: 3px;
+    top: 0;
+}
+
+.cross::after {
+    content: '';
+    position: absolute;
+    width: 8px;
+    height: 2px;
+    background-color: gold;
+    left: 0;
+    top: 3px;
+}
+
+.lion {
+    width: 6px;
+    height: 4px;
+    background-color: gold;
+    border-radius: 2px;
+    position: relative;
+}
+
+.lion::before {
+    content: '';
+    position: absolute;
+    width: 2px;
+    height: 2px;
+    background-color: gold;
+    border-radius: 50%;
+    left: 1px;
+    top: -1px;
+}
+
+.right-section {
+    flex: 1;
+    background-color: #822323;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 40px;
+    min-width: 0; /* prevents overflow-induced gaps */
+}
+
+.login-form {
+    width: 100%;
+    max-width: 400px;
+}
+
+.login-form h2 {
+    color: white;
+    font-size: 34px;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 900; /* Black */
+    margin-bottom: 6px;
+    text-transform: uppercase;
+    text-align: center;
+}
+
+.subtitle {
+    color: white;
+    font-size: 14px;
+    font-family: 'DM Sans', sans-serif;
+    font-weight: 900; /* Black */
+    margin-bottom: 36px;
+    text-align: center;
+}
+
+.form-group {
+    margin-bottom: 30px;
+    width: 88%;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.form-group label {
+    color: white;
+    font-size: 12px;
+    font-family: 'DM Sans', sans-serif;
+    font-weight: 700; /* Bold */
+    text-transform: uppercase;
+    display: block;
+    margin-bottom: 8px;
+}
+
+.form-group input {
+    width: 100%;
+    height: 48px;
+    padding: 12px 14px;
+    background-color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    color: #333;
+}
+
+.form-group input:focus {
+    outline: none;
+    box-shadow: 0 0 0 2px rgba(255, 255, 255, 0.3);
+}
+
+.login-btn {
+    width: 220px;
+    height: 50px;
+    padding: 0 16px;
+    background-color: black;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 14px;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 800; /* Extra Bold */
+    text-transform: uppercase;
+    cursor: pointer;
+    display: block;
+    margin: 24px auto;
+    transition: background-color 0.3s ease;
+}
+
+.login-btn:hover {
+    background-color: #333;
+}
+
+.links {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    align-items: center;
+    text-align: center;
+}
+
+.links a {
+    color: white;
+    text-decoration: none;
+    font-size: 12px;
+    transition: color 0.3s ease;
+}
+
+.links a:hover {
+    color: #ccc;
+}
+
+.forgot-password { display: none !important; }
+
+.sign-up {
+    text-align: left;
+    font-family: 'DM Sans', sans-serif;
+    font-weight: 900; /* Black */
+}
+
+@media (max-width: 768px) {
+    .main-container {
+        flex-direction: column;
+        width: 100vw;
+    }
+    
+    .left-section {
+        height: 40%;
+        width: 100vw;
+    }
+    
+    .right-section {
+        height: 60%;
+        padding: 20px;
+        width: 100vw; /* ensure no right-side gap */
+    }
+    
+    .hau-logo {
+        width: clamp(160px, 60vw, 280px);
+    }
+    
+    .logo {
+        width: 150px;
+        height: 150px;
+    }
+    
+    .login-form h2 {
+        font-size: 28px;
+    }
+}
+
+@media (max-width: 480px) {
+    .right-section { padding: 16px; width: 100vw; }
+    .login-form { max-width: 360px; }
+    .login-form h2 { font-size: 26px; }
+    .subtitle { font-size: 13px; margin-bottom: 28px; }
+    .form-group { width: 92%; margin-bottom: 20px; }
+    .form-group input { height: 44px; font-size: 15px; }
+    .login-btn { width: 200px; height: 46px; margin: 20px auto; }
+}

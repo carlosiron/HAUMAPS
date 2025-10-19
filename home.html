@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HAU MAPS - Home</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@700;900&family=Poppins:wght@600;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="home.css">
+</head>
+<body>
+    
+    
+    <div class="main-container">
+        <div class="sidebar">
+            
+            
+            <div class="user-profile">
+                <div class="user-icon">
+                    <div class="user-avatar"></div>
+                </div>
+                <div class="user-info">
+                    <div class="user-name">Carlo Siron</div>
+                    <button class="view-profile-btn">View profile</button>
+                </div>
+                <div class="dropdown-icon">▼</div>
+            </div>
+            
+            <nav class="navigation">
+                <a class="nav-item" href="inbox.html">
+                    <img class="nav-icon-img" src="images/inbox.png" alt="Inbox">
+                    <span>Inbox</span>
+                </a>
+                <a class="nav-item" href="activity.html">
+                    <img class="nav-icon-img" src="images/activity.png" alt="Activity">
+                    <span>Activity</span>
+                </a>
+                <a class="nav-item" href="notifications.html">
+                    <img class="nav-icon-img" src="images/notifications.png" alt="Notifications">
+                    <span>Notifications</span>
+                </a>
+                <a class="nav-item" href="saved-places.html">
+                    <img class="nav-icon-img" src="images/saved-places.png" alt="Saved Places">
+                    <span>Saved Places</span>
+                </a>
+                <a class="nav-item" href="settings.html">
+                    <img class="nav-icon-img" src="images/settings.png" alt="Settings">
+                    <span>Settings</span>
+                </a>
+                <a class="nav-item" href="help.html">
+                    <img class="nav-icon-img" src="images/help-circle.png" alt="Help and feedback">
+                    <span>Help and feedback</span>
+                </a>
+                <a class="nav-item" href="call-us.html">
+                    <img class="nav-icon-img" src="images/phone.png" alt="Call us">
+                    <span>Call us</span>
+                </a>
+            </nav>
+            
+            <div class="sign-out">
+                <img class="nav-icon-img" src="images/log-out.png" alt="Sign Out">
+                <span>Sign Out</span>
+            </div>
+        </div>
+        
+        <div class="map-container">
+            <div class="map">
+                <div class="map-content">
+                    <iframe class="gmap-embed" src="https://www.google.com/maps?q=Holy+Angel+University,Angeles+City&output=embed" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+            </div>
+            
+            <!-- Mobile top nav (hamburger + quick info) -->
+            <div class="top-nav-bar">
+                <div class="hamburger-menu"><img class="menu-icon-img" src="images/menu.png" alt="Menu"></div>
+            </div>
+            
+            
+            
+            <!-- Bottom search bar -->
+            <div class="bottom-search-bar">
+                <div class="search-tray">
+                    <img class="search-icon-img" src="images/Search.png" alt="Search">
+                    <input type="text" placeholder="Where to?" class="search-input">
+                </div>
+            </div>
+
+            <!-- Search Drawer -->
+            <div class="drawer-backdrop"></div>
+            <div class="search-drawer" aria-hidden="true">
+                <div class="drawer-content">
+                    <div class="drawer-handle"></div>
+                    <div class="drawer-search">
+                        <img class="drawer-search-icon-img" src="images/Search.png" alt="Search">
+                        <input type="text" placeholder="Where to?" class="drawer-search-input">
+                    </div>
+
+                    <div class="drawer-sections">
+                        <div class="section-title">Campus Buildings</div>
+                        <div class="building-list">
+                            <button class="building-item" data-name="SJH (Saint Joseph Hall)" data-lat="15.132607" data-lng="120.589189">SJH (Saint Joseph Hall)</button>
+                            <button class="building-item" data-name="MGN (Mamerto G Nepomuceno Building)" data-lat="15.13276801599219" data-lng="120.58967813568854">MGN (Mamerto G Nepomuceno Building)</button>
+                            <button class="building-item" data-name="PGN (Peter G Nepomuceno Building)" data-lat="15.132306244989383" data-lng="120.59009838866412">PGN (Peter G Nepomuceno Building)</button>
+                            <button class="building-item" data-name="APS (Archbishop Pedro Santos Building)" data-lat="15.13197404375514" data-lng="120.59006227071082">APS (Archbishop Pedro Santos Building)</button>
+                            <button class="building-item" data-name="DJDN (Don Juan D. Nepomuceno Building/Main Building)" data-lat="15.133481286633774" data-lng="120.59036429385799">DJDN (Don Juan D. Nepomuceno Building/Main Building)</button>
+                            <button class="building-item" data-name="SFJ (San Francisco De Javier Building)" data-lat="15.133406639157267" data-lng="120.59083140455654">SFJ (San Francisco De Javier Building)</button>
+                            <button class="building-item" data-name="GGN (Geromin G Nepomuceno Building)" data-lat="15.132059369788552" data-lng="120.59049951443356">GGN (Geromin G Nepomuceno Building)</button>
+                            <button class="building-item" data-name="SH (Sacred Heart Building)" data-lat="15.13181168085956" data-lng="120.58928490972319">SH (Sacred Heart Building)</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
